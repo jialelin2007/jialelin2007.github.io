@@ -1,0 +1,139 @@
+---
+# Only the main Sass file needs front matter (the dashes are enough)
+---
+@charset "utf-8";
+
+@use "sass:math";
+@use "sass:string";
+
+@use "variables" with (
+  $max-content-width: {{ site.max_width | default:  "930px" }}
+);
+
+@use "themes";
+@use "layout";
+@use "typography";
+@use "navbar";
+@use "footer";
+@use "blog";
+@use "publications";
+@use "components";
+@use "utilities";
+@use "tabs";
+@use "teachings";
+@use "typograms";
+
+#navbar .navbar-nav .nav-link {
+  text-transform: uppercase;
+}
+
+.post-header .post-title {
+  font-weight: 700;
+}
+
+#search-toggle.search-icon-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  line-height: 1;
+  vertical-align: middle;
+  transform: translateY(4px);
+}
+
+#search-toggle.search-icon-button i,
+#light-toggle i {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1rem;
+  height: 1rem;
+  line-height: 1;
+}
+
+.social .contact-icons {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8rem;
+}
+
+.social .contact-icons a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 4rem;
+  height: 4rem;
+  border-radius: 50%;
+  background: var(--global-text-color);
+  color: var(--global-bg-color);
+  line-height: 1;
+  text-decoration: none;
+  transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
+  vertical-align: middle;
+}
+
+.social .contact-icons a:hover {
+  background: var(--global-theme-color);
+  color: var(--global-hover-text-color);
+  text-decoration: none;
+}
+
+.social .contact-icons a svg {
+  display: block;
+  width: 4rem;
+  height: 4rem;
+  margin-bottom: 0;
+}
+
+.social .contact-icons a svg image {
+  width: 4rem;
+  height: 4rem;
+}
+
+.social .contact-icons a i {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 4rem;
+  height: 4rem;
+  color: inherit;
+  line-height: 1;
+}
+
+.social .contact-icons a i::before {
+  color: inherit;
+  line-height: 1;
+}
+
+.social .contact-icons a:hover i::before {
+  color: var(--global-hover-text-color);
+}
+
+.social .contact-icons a .fa-github::before {
+  content: "\f113";
+  font-size: 2.9rem;
+}
+
+.social .contact-icons a .ai-orcid::before {
+  content: "iD";
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 2.35rem;
+  font-style: normal;
+  font-weight: 400;
+  letter-spacing: -0.08em;
+}
+
+.social .contact-icons a .hf-icon {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.5rem;
+  font-style: normal;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+}
+
+.social .contact-icons a .hf-icon::before {
+  content: "HF";
+  color: inherit;
+}

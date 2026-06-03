@@ -1,4 +1,15 @@
-.DS_Store
-Thumbs.db
-.vscode/
+_site/
+.bundle/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+vendor/
 
+.DS_Store
+.idea/
+.ruby-version
+.venv/
+node_modules/
+
+assets/libs/
+al-folio-upgrade-report.md

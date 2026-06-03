@@ -1,0 +1,11 @@
+# Social links displayed by al-folio.
+github_username: jialelin2007
+google_scholar:
+  title: Google Scholar
+  url: https://scholar.google.com/citations?user=UuJy0LAAAAAJ
+  logo: ai ai-google-scholar
+orcid_id: 0009-0003-1190-2616
+huggingface:
+  title: Hugging Face
+  url: https://huggingface.co/jialelin2007
+  logo: hf-icon
