@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://jialelin2007.github.io/sitemap.xml
